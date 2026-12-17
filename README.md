@@ -1,6 +1,6 @@
 # Niedersachsen Restaurant KG – Natural-Language Q&A
 
-Bonus project for *Creation and Application of Knowledge Graphs* (LUH, WiSe 2026/27).
+Project for *Creation and Application of Knowledge Graphs* (Leibniz University Hannover, WiSe 2026/27).
 
 Ask questions in plain English (or German) about restaurants in Lower Saxony. An LLM turns
 the question into SPARQL, the query runs on the knowledge graph, and the answer is written
